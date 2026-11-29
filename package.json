@@ -2,10 +2,22 @@
   "name": "gh-manager",
   "module": "src/index.ts",
   "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check",
+    "test": "bun test --check"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
     "typescript": "^7"
+  },
+  "dependencies": {
+    "@octokit/webhooks-types": "^7.6.1"
+  },
+  "version": "0.1.0",
+  "exports": {
+    ".": "./src/index.ts"
   }
 }
